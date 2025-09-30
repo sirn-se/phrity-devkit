@@ -37,7 +37,7 @@ class InstallCommand extends Command
 
     protected function execute(InputInterface $input, OutputInterface $output): int
     {
-        $this->style = (new SymfonyStyle($input, $output))->getErrorStyle();
+        $this->style = (new SymfonyStyle($input, $output));
 
         $source = realpath(__DIR__ . '/../');
         $target = $this->directory($input->getOption('target') ?? '.');
